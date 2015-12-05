@@ -9,3 +9,4 @@ To increase icon sizes relative to their container, use the fa-lg (33% increase)
 <i class="fa fa-camera-retro fa-3x"></i> fa-3x
 <i class="fa fa-camera-retro fa-4x"></i> fa-4x
 <i class="fa fa-camera-retro fa-5x"></i> fa-5x`
+more details https://fortawesome.github.io/Font-Awesome/examples/
